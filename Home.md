@@ -9,6 +9,6 @@
 
 ## Details
 
-[[Build|Build]]
-[[REST API documentaiton|API]]
-[[Technocal Notes|Technical Notes]]
+  * [[Build|Build]]
+  * [[REST API documentaiton|API]]
+  * [[Technical Notes|Technical Notes]]
