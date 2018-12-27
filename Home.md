@@ -1,11 +1,14 @@
 # Trading Simulator
 
 ## Features
+
   * order acceptance;
   * order matching based on price-time priority;
   * trade generation;
   * order cancellation.
 
-## Technical notes
+## Details
 
-[[Notes|Technical Notes]]
+[[Build|Build]]
+[[REST API documentaiton|API]]
+[[Technocal Notes|Technical Notes]]
